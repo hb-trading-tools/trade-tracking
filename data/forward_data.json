@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-30T06:10:09.682518+00:00",
+ "generated_utc": "2026-12-01T06:10:08.396662+00:00",
  "deploy_epoch": "2026-07-02",
  "equity": 9613.41,
  "dd": 386.59,
@@ -420,7 +420,7 @@
    "week": 0,
    "total": 12,
    "cumR": -6.93,
-   "fwd_rmo": -1.41,
+   "fwd_rmo": -1.4,
    "exp_rmo": 1.22,
    "verdict": "watch"
   },
@@ -456,7 +456,7 @@
    "week": 0,
    "total": 7,
    "cumR": -5.17,
-   "fwd_rmo": -1.05,
+   "fwd_rmo": -1.04,
    "exp_rmo": 0.22,
    "verdict": "in-band"
   },
@@ -465,7 +465,7 @@
    "week": 0,
    "total": 13,
    "cumR": -5.93,
-   "fwd_rmo": -1.2,
+   "fwd_rmo": -1.19,
    "exp_rmo": 1.2,
    "verdict": "watch"
   },
@@ -474,7 +474,7 @@
    "week": 0,
    "total": 39,
    "cumR": -3.93,
-   "fwd_rmo": -0.8,
+   "fwd_rmo": -0.79,
    "exp_rmo": 2.36,
    "verdict": "off-band (LOW freq \u2014 check journal for rejects!)"
   }
