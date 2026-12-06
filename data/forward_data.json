@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-05T07:00:01.206466+00:00",
+ "generated_utc": "2026-12-06T06:10:04.331090+00:00",
  "deploy_epoch": "2026-07-02",
  "equity": 9613.41,
  "dd": 386.59,
@@ -420,7 +420,7 @@
    "week": 0,
    "total": 12,
    "cumR": -6.93,
-   "fwd_rmo": -1.36,
+   "fwd_rmo": -1.35,
    "exp_rmo": 1.22,
    "verdict": "watch"
   },
@@ -438,7 +438,7 @@
    "week": 0,
    "total": 12,
    "cumR": 1.96,
-   "fwd_rmo": 0.39,
+   "fwd_rmo": 0.38,
    "exp_rmo": 0.47,
    "verdict": "in-band"
   },
